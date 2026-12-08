@@ -11,7 +11,7 @@
 <a href="https://t.me/dalvedo" target="_blank">
 <img src=https://img.shields.io/badge/telegram-%232CA5E0.svg?&style=for-the-badge&logo=telegram&logoColor=white alt=telegram style="margin-bottom: 5px;" />
 </a>
-<a href="https://www.kaggle.com/dalvedo" target="_blank">
+<a href="https://www.kaggle.com/dbezlepko" target="_blank">
 <img src=https://img.shields.io/badge/kaggle-%2344BAE8.svg?&style=for-the-badge&logo=kaggle&logoColor=white alt=kaggle style="margin-bottom: 5px;" />
 </a>  
 </div>  
