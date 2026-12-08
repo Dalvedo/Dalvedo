@@ -17,7 +17,7 @@
 </div>  
   
 
-## **<div align="center">Data Science student and intern at @SENATOROVAI · I lead projects with agentic development</div>**  
+## **<div align="center">Data Science student · I lead projects with agentic development</div>**  
   
 
 <div align="center">📍 Location: Yerevan, Armenia</div>  
@@ -29,7 +29,7 @@
 ## About me  
 
 
-- 🌱 I’m learning Data Science and Python at SENATOROVAI  
+- 🌱 I’m learning Data Science and Python  
   
 
 - 🤖 I lead projects with AI agents (Claude Code): from client request to brief, technical specification, tasks, code and deployment  
